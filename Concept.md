@@ -37,11 +37,11 @@ Kenmerken van de doelgroep:
 
 ### Moodboard
 
-![Moodboard](readme_images/moadboard.jpg)
+![](https://github.com/JelleHotting/TECH24-25/blob/main/readme_images/moadboard.jpg)
 
 ### Kleurenpalet
 
-![Kleurenpalet](readme_images/kleurenpalet.jpeg)
+![](https://github.com/JelleHotting/TECH24-25/blob/main/readme_images/kleurenpalet.jpeg)
 
 
 ### Job Stories
