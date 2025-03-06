@@ -1,1 +1,0 @@
-De eerste 3 weken ben ik vooral bezig geweest met opdrachten maken om zo in de backend te leren werken. Ook heb ik mijn kennis van frontend Javascript opnieuw naar boven gehaald, nadat ik hier een lange tijd niet mee gewerkt had. Werken in de back end bleek lastiger te zijn dan ik verwacht had, maar ik heb wel veel nieuwe dingen geleerd.
