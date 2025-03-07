@@ -14,6 +14,10 @@ Voor mij is dat nu niet allemaal duidelijk hoe het bij elkaar komt tot één pro
 ## Week 4
 In week 4 ben ik samen met mijn team gaan kijken naar wat we zouden kunnen maken als eindopdracht. We hebben gekeken naar verschillende concepten zo als een schoen matching website. Uiteindelijk hebben we met ze alle besloten om iets te gaan doen waar iedereen interessen aan heeft. Een clash of clans matching website waarbij je als speler of als clan mensen kunt rekruten voor je clan of om vrienden te worden.
 
+Deze week hebben we ons vooral beziggehouden met de inlogfunctie van onze applicatie. Tijdens het testen kwamen we erachter dat je meerdere accounts kon aanmaken met hetzelfde e-mailadres, terwijl dit niet de bedoeling was. Omdat we hiervoor nog geen foutmelding hadden ingesteld in het registratieformulier, probeerde het systeem bij het inloggen altijd de eerste gebruiker met dat e-mailadres te vinden. Dit zorgde ervoor dat ik vaak niet kon inloggen, wat best frustrerend was. Uiteindelijk heb ik hierdoor geleerd hoe belangrijk goede foutafhandeling is bij het werken met databases.
+
+Later in de week hebben we gekeken naar de beveiliging van internetverkeer en geleerd hoe kwetsbaar online systemen eigenlijk zijn. Vooral websites zonder HTTPS-versleuteling zijn makkelijk te hacken. Daarnaast hebben we kennis gemaak met bcrypt waarmee je je website kan beveiligen en hoe je css gebruikt om je code op te schonen voor dat je doorverwezen wordt.
+
 Ik heb in week 4 vooral gefocust op de competenties Oriënteren en begrijpen en Conceptualiseren & verbeelden. Dit omdat we in deze week onze volledige ontwerp hebben uitgewerkt. 
 
 ###Oriënteren en begrijpen
