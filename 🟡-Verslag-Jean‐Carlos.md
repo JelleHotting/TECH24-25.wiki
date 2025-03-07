@@ -20,8 +20,26 @@ Ik heb in week 4 vooral gefocust op de competenties Oriënteren en begrijpen en 
 Ik ben online gaan kijken naar andere websites die er zijn die ook een soort matching website hebben om te kijken hoe zei het doen. Daarbij is het mij opgevallen dat het niet perse een matching website was maar een manier om te kijken hoever mensen zijn de game. Je kon je zelf matchen aan een clan maar het was niet de focus van de website. Een voorbeeld daarvan is de website hieronder:
 <img width="1600" alt="Scherm­afbeelding 2025-03-07 om 13 59 15" src="https://github.com/user-attachments/assets/6836de2b-210e-490b-977d-0fc166285387" />
 
-Verder ben ik samen met jelle gaan zoeken naar api's die we kunnen gebruiken. We zijn direct bij de officiële website van Clash of clans gekomen waar ze hun eigen api online hebben staan. Ik ben toen gaan kijken wat we allemaal met de api konden. Daar stond eigelijk alles wat we nodig hadden.
+Verder ben ik samen met jelle gaan zoeken naar api's die we kunnen gebruiken. We zijn direct bij de officiële website van Clash of clans gekomen waar ze hun eigen api online hebben staan. Ik ben toen gaan kijken wat we allemaal met de api konden. Daar stond eigelijk alles wat we nodig hadden. 
 
+Deze stappen hebben mij geholpen om de doelgroep beter te begrijpen en te bepalen welke functionaliteiten essentieel zijn om aan hun verwachtingen te voldoen. Hierdoor heb ik een sterke basis gelegd voor de verdere ontwikkeling van de website.
 
 ###Conceptualiseren & verbeelden
+Ik ben gaan werken aan een aantal moodboards om onze visie en de visuele stijl van de game in kaart te brengen zie afbeeldingen hieronder:
+
+<img width="889" alt="Scherm­afbeelding 2025-03-07 om 14 06 55" src="https://github.com/user-attachments/assets/67bcbc89-8f8c-4e8a-af82-30290d7f6eef" />
+
+<img width="326" alt="Scherm­afbeelding 2025-03-07 om 14 09 03" src="https://github.com/user-attachments/assets/66e0754d-b613-485b-a640-65a1e9d6b1a7" />
+
+Aan de hand van de moodboards ben ik naar de adobe color website gegaan om een color pallet te realiseren die wij kunnen gebruiken voor onze visuele stijl voor de website.
+<img width="884" alt="Scherm­afbeelding 2025-03-07 om 14 10 42" src="https://github.com/user-attachments/assets/ae966e38-724f-458f-b445-14efe40fcb0d" />
+
+Deze stappen hebben mij geholpen bij het in kaart brengen van de richtlijnen van het concept hebben bepalen welke kleuren en elementen we kunnen gebruiken voor ons design. Daaruit heb ik samen met mijn team een aantal concepten kunnen maken zoals de schermen hieronder:
+
+<img width="617" alt="Scherm­afbeelding 2025-03-07 om 14 16 55" src="https://github.com/user-attachments/assets/3eec7794-d240-4032-953d-6ab3c8c6b74a" />
+
+<img width="437" alt="Scherm­afbeelding 2025-03-07 om 14 17 19" src="https://github.com/user-attachments/assets/d4e94f65-5f82-4153-9da7-30e84cf375b0" />
+
+<img width="434" alt="Scherm­afbeelding 2025-03-07 om 14 17 38" src="https://github.com/user-attachments/assets/6b97b15b-b800-4117-b604-a7be35e215be" />
+
 
