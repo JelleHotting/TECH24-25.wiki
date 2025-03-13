@@ -1,1 +1,2 @@
-![Stijlblad](https://github.com/user-attachments/assets/d9c0e6df-5713-4bf8-bef3-f595979ea5d4)
+
+![Stijlblad](https://github.com/user-attachments/assets/eda9fd63-d775-4134-bd27-cacb3af163bd)
