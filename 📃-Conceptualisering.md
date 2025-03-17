@@ -98,6 +98,16 @@ zodat ik direct een keuze kan maken zonder eindeloos te scrollen.
     - Suggesties voor populaire of aanbevolen clans.
     - Mogelijkheid om een lijst met favorieten op te slaan voor later gebruik.
 
+###inlog/registreren pagina
+
+** We hebben de website zo ontworpen dat gebruikers die nog niet zijn ingelogd, automatisch worden doorgestuurd naar de inlogpagina.
+
+Op de inlogpagina kunnen zij inloggen met hun e-mailadres en wachtwoord. Als een gebruiker nog geen account heeft, kan hij er een aanmaken via de knop "Maak account". Wanneer de gebruiker hierop klikt, wordt hij doorgestuurd naar de registratiepagina.
+
+Op de registratiepagina kan een nieuw account worden aangemaakt door een e-mailadres, gebruikersnaam, wachtwoord en bevestigingswachtwoord in te voeren. Daarnaast is er een link aanwezig waarmee de gebruiker eenvoudig terug kan navigeren naar de inlogpagina.
+
+Voor de styling van zowel de inlog- als de registratiepagina hebben we één gezamenlijke CSS-bestand gebruikt, zodat beide pagina's exact dezelfde vormgeving hebben.
+
 
 ## Technische Analyse
 
