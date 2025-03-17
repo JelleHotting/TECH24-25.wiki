@@ -9,3 +9,5 @@ In deze week hebben ik en mijn groep verder gewerkt aan het conceptualiseren en 
 
 <img width="689" alt="Scherm­afbeelding 2025-03-07 om 14 24 25" src="https://github.com/user-attachments/assets/9c49dc65-35d6-484b-92a1-5331d8f60c53" />
 
+## week 5
+
