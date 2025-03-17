@@ -98,9 +98,9 @@ zodat ik direct een keuze kan maken zonder eindeloos te scrollen.
     - Suggesties voor populaire of aanbevolen clans.
     - Mogelijkheid om een lijst met favorieten op te slaan voor later gebruik.
 
-###inlog/registreren pagina
+### inlog/registreren pagina
 
-** We hebben de website zo ontworpen dat gebruikers die nog niet zijn ingelogd, automatisch worden doorgestuurd naar de inlogpagina.
+##  We hebben de website zo ontworpen dat gebruikers die nog niet zijn ingelogd, automatisch worden doorgestuurd naar de inlogpagina.
 
 Op de inlogpagina kunnen zij inloggen met hun e-mailadres en wachtwoord. Als een gebruiker nog geen account heeft, kan hij er een aanmaken via de knop "Maak account". Wanneer de gebruiker hierop klikt, wordt hij doorgestuurd naar de registratiepagina.
 
