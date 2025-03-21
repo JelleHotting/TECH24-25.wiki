@@ -14,3 +14,6 @@ Later in de week zijn we verder gegaan met een stukje hacking over het internet 
 
 Ik ben begonnen met de Clash of Clans API importeren in de applicatie alleen had ik hier veel moeite mee aan het begin. Omdat de API een IP whitelist heeft heb ik aan Ivo gevraagd wat ik het beste kon doen en na verder zoeken op internet ben ik erachter gekomen dat je via een proxy van Clash of Clans zelf de requests kan omleiden.
 ![image](https://github.com/user-attachments/assets/cb19acc7-1f58-48a0-a3b7-71ef3021401e)
+
+## Week 5
+Ik ben deze week vooral verder gegaan met bug fixing, zo heb ik ervoor gezorg dat er een 404 route is met een mooie gestijlde pagina. Ook heb ik een uitlog functie gemaakt
