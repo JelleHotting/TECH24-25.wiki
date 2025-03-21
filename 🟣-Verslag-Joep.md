@@ -13,4 +13,4 @@ In deze week hebben ik en mijn groep verder gewerkt aan het conceptualiseren en 
 Deze week heb ik vooral aan de clan informatie pagina gewerkt. Ook zijn ik en mijn groepje deze week begonnen met het maken van sessions, hiervoor moest in in de terminal iets downloaden, maar omdat ik een "s" teveel neergezet had had ik bijna het verkeerde bestand gedownload.  
 
 ## Week 6
-Ik heb een algemene stijlpagina aangemaakt voor onderander de variabele kleuren. Ook heb ik met wat uitleg van ChatGPT LazyLoad aan onze site toegevoegd. Het lazyload toevoegen ging best makkelijk, maar het echt laten werken was wat lastiger. Dit kwam omdat ik de javascript niet goed gelijkend had door er geen /javascript voor te zetten, waar het bestand in stond.   
+Ik heb een algemene stijlpagina aangemaakt voor onderander de variabele kleuren. Ook heb ik met wat uitleg van ChatGPT LazyLoad aan onze site toegevoegd. Het lazyload toevoegen ging best makkelijk, maar het echt laten werken was wat lastiger. Dit kwam omdat ik de javascript niet goed gelinkend had door er geen /javascript voor te zetten, waar het bestand in stond.   
