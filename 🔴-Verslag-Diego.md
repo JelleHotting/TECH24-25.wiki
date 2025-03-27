@@ -11,5 +11,10 @@ Deze week heeft Ivo uitgelegd hoe belangrijk het is om de beveiliging van je web
 In week 5 ben ik begonnen met het werken aan de registratiepagina. Ik heb me gefocust op de lay-out van het invulformulier, waarbij ik ervoor heb gezorgd dat de invulvelden de juiste grootte hebben en op de juiste positie staan.
 ![Screenshot 2025-03-11 110053](https://github.com/user-attachments/assets/b577d321-8f49-4e0f-8397-46f314fefd4f)
 
+## Week 6
+in week 6 ben ik begonnen met de site modernermaken met het plaatsen van @keyframes op de de inlog, registeren en de home pagina. op de inlog en de registeren pagina heb ik gezet dat als de pagina load, easen de login en de registeren form in het scherm. op de home pagina heb ik de @keyframe gezet op de zoek balk, wat hier gebeurt wanneer je de pagina load is dat de zoek balk uitsprijd.
+
+## Week 7
+
 in de tweede les heb ik de login en de registreren pagina aangepast naar de doel groep. bij de registreren pagina heb ik ook een bevestig je passwoord gezet zodat de gebruiker minder vouten kunt maken.
 ![Screenshot 2025-03-13 151739](https://github.com/user-attachments/assets/e4f10840-f019-499d-9c55-2b5b4abbf74b)
