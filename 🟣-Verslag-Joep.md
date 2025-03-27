@@ -17,3 +17,6 @@ Ik heb een algemene stijlpagina aangemaakt voor onderander de variabele kleuren.
 
 ## Week 7
 Deze week heb ik aan de backend gewekt. Specifiek aan de functie om opgeslagen clans te kunnen verwijderen. Om dit te doen moest ik daarvoor nog een paar dingen doen, namelijk 1. Het begrijpen van de backend en hoe je clans opslaat en 2. De opgeslagen clans zichtbaar maken op de profiel pagina. Na veel werk hieraan had ik aan de hand van de al geschreven code een nieuw stuk code gemaakt waardoor je de clans uit je opgeslagen lijst weg kon halen. Deze werkte alleen nog niet helemaal, wat achteraf bleek te komen omdat ik ergens "username" in plaat van "user" neer had gezet. Maar na dit samen met Jelle veranderd te hebben werkte deze functie wel. Hierna ben ik vooral bezig geweest met het mooi maken en stijlen van de profiel pagina en wat andere kleine klusjes. Ook heb ik deze week op Figma een mock-up gemaakt van een mogelijke licht mode voor onze site, maar na het ere met het team over te hebben, hebben we er toch voor gekozen om geen light mode toe te voegen.
+
+![image](https://github.com/user-attachments/assets/349222bc-f753-462c-9b65-31b39fcb2ca0)
+
