@@ -20,7 +20,7 @@ Later in de week hebben we gekeken naar de beveiliging van internetverkeer en ge
 
 Ik heb in week 4 vooral gefocust op de competenties Oriënteren en begrijpen en Conceptualiseren & verbeelden. Dit omdat we in deze week onze volledige ontwerp hebben uitgewerkt. 
 
-###Oriënteren en begrijpen
+### Oriënteren en begrijpen
 Ik ben online gaan kijken naar andere websites die er zijn die ook een soort matching website hebben om te kijken hoe zei het doen. Daarbij is het mij opgevallen dat het niet perse een matching website was maar een manier om te kijken hoever mensen zijn de game. Je kon je zelf matchen aan een clan maar het was niet de focus van de website. Een voorbeeld daarvan is de website hieronder:
 <img width="1600" alt="Scherm­afbeelding 2025-03-07 om 13 59 15" src="https://github.com/user-attachments/assets/6836de2b-210e-490b-977d-0fc166285387" />
 
@@ -28,7 +28,7 @@ Verder ben ik samen met jelle gaan zoeken naar api's die we kunnen gebruiken. We
 
 Deze stappen hebben mij geholpen om de doelgroep beter te begrijpen en te bepalen welke functionaliteiten essentieel zijn om aan hun verwachtingen te voldoen. Hierdoor heb ik een sterke basis gelegd voor de verdere ontwikkeling van de website.
 
-###Conceptualiseren & verbeelden
+### Conceptualiseren & verbeelden
 Ik ben gaan werken aan een aantal moodboards om onze visie en de visuele stijl van de game in kaart te brengen zie afbeeldingen hieronder:
 
 <img width="889" alt="Scherm­afbeelding 2025-03-07 om 14 06 55" src="https://github.com/user-attachments/assets/67bcbc89-8f8c-4e8a-af82-30290d7f6eef" />
