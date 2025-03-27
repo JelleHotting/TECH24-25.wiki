@@ -11,6 +11,7 @@ Wij hebben voor Poppins gekozen omdat het er modern en strak uitziet. Dit letter
 
 ## Logo
 Voor onze logo hebben we type logo gekozen met een kleine vector van een wereld bol. Dit hebben wij gedaan omdat ons doel voor de website het verbinden van spelers met andere spelers en clans. Wij hebben voor zowel de pc versie als voor mobiele versie een logo gemaakt. Dit omdat wij nog niet zeker weten of wij de mobiele versie gaan maken maar dan hebben wij het in ieder geval al.
+
 <img width="499" alt="Scherm­afbeelding 2025-03-27 om 12 43 25" src="https://github.com/user-attachments/assets/c2f66124-6340-48b9-b584-86302fd01741" />
 
 ## elementen
