@@ -46,4 +46,10 @@ Deze stappen hebben mij geholpen bij het in kaart brengen van de richtlijnen van
 
 <img width="434" alt="Scherm­afbeelding 2025-03-07 om 14 17 38" src="https://github.com/user-attachments/assets/6b97b15b-b800-4117-b604-a7be35e215be" />
 
+## week 5
+
+## week 6
+
+## week 7
+
 
