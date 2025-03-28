@@ -5,7 +5,7 @@ De eerste 3 weken ben ik vooral bezig geweest met opdrachten maken om zo in de b
 
 
 ## Week 4
-In deze week hebben ik en mijn groep verder gewerkt aan het conceptualiseren en verbeelden, we hebben een meerdere ideeën bedacht en voor ons uiteindelijke idee een job story en schermschetsen in Figma gemaakt. Deze week ben ik ook begonnen met het prototypen. Ik heb onder andere de stijling voor de inlog pagina, samen met Diego gemaakt. Deze week heb ik geleerd hoe belangrijk de beveiliging van onze website is en op wat voor manieren het fout kan gaan asl we als groep niet goed op onze security letten. Ook heb ik leren werken met data uit een API ophalen en het maken van een werkende zoekbalk. 
+In deze week hebben ik en mijn groep verder gewerkt aan het conceptualiseren en verbeelden, we hebben een meerdere ideeën bedacht en voor ons uiteindelijke idee een job story en schermschetsen in Figma gemaakt. Ik heb onderandere de inlog pagina en clan informatie pagina ontworpen. Voor de clan pagina heb ik in het spel zelf gekeken naar welke informatie zij bij een clan neersteken en aan de hand vaarvan heb ik kunnen beslissen welke informatie wij op onze uiteindelijke website gaan laten zien. Deze week ben ik ook begonnen met het prototypen. Ik heb onder andere de stijling voor de inlog pagina, samen met Diego gemaakt. Deze week heb ik geleerd hoe belangrijk de beveiliging van onze website is en op wat voor manieren het fout kan gaan asl we als groep niet goed op onze security letten. Ook heb ik leren werken met data uit een API ophalen en het maken van een werkende zoekbalk. 
 
 <img width="689" alt="Scherm­afbeelding 2025-03-07 om 14 24 25" src="https://github.com/user-attachments/assets/9c49dc65-35d6-484b-92a1-5331d8f60c53" />
 
