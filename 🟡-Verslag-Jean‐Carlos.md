@@ -47,6 +47,14 @@ Deze stappen hebben mij geholpen bij het in kaart brengen van de richtlijnen van
 <img width="434" alt="Scherm­afbeelding 2025-03-07 om 14 17 38" src="https://github.com/user-attachments/assets/6b97b15b-b800-4117-b604-a7be35e215be" />
 
 ## week 5
+in week 5 ben ik begonnen met het vormgeven van de zoek pagina van de website aan de hand van het figma ontwerp.
+<img width="1684" alt="Scherm­afbeelding 2025-03-28 om 14 03 51" src="https://github.com/user-attachments/assets/55368262-ed04-4357-b98a-fb19a7335b3a" />
+
+iets wat ik voor het eerst had gedaan is werken met een gradiënt op text om de uitkomst te realiseren die hier onder op de foto te zien is.
+<img width="500" alt="Scherm­afbeelding 2025-03-28 om 14 05 19" src="https://github.com/user-attachments/assets/aa1adcc2-486e-4de9-9b85-8cf46df75bf8" />
+
+<img width="860" alt="Scherm­afbeelding 2025-03-28 om 14 06 35" src="https://github.com/user-attachments/assets/6821cf46-4e48-46f6-a2a9-71138fa2585f" />
+zo ben ik erachter gekomen dat je met -webkit-background-clip: text; background-clip: text; ervoor kan zorgen dat je de gradiënt alleen op de tekst kan krijgen. Hiermee had ik nog nooit mee gewerkt dus dat von ik al een mooie toevoeging op mijn werk.
 
 ## week 6
 
