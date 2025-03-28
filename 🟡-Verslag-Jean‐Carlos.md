@@ -51,6 +51,7 @@ in week 5 ben ik begonnen met het vormgeven van de zoek pagina van de website aa
 <img width="1684" alt="Scherm­afbeelding 2025-03-28 om 14 03 51" src="https://github.com/user-attachments/assets/55368262-ed04-4357-b98a-fb19a7335b3a" />
 
 iets wat ik voor het eerst had gedaan is werken met een gradiënt op text om de uitkomst te realiseren die hier onder op de foto te zien is.
+
 <img width="500" alt="Scherm­afbeelding 2025-03-28 om 14 05 19" src="https://github.com/user-attachments/assets/aa1adcc2-486e-4de9-9b85-8cf46df75bf8" />
 
 <img width="860" alt="Scherm­afbeelding 2025-03-28 om 14 06 35" src="https://github.com/user-attachments/assets/6821cf46-4e48-46f6-a2a9-71138fa2585f" />
