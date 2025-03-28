@@ -16,4 +16,18 @@ Ik ben begonnen met de Clash of Clans API importeren in de applicatie alleen had
 ![image](https://github.com/user-attachments/assets/cb19acc7-1f58-48a0-a3b7-71ef3021401e)
 
 ## Week 5
-Ik ben deze week vooral verder gegaan met bug fixing, zo heb ik ervoor gezorg dat er een 404 route is met een mooie gestijlde pagina. Ook heb ik een uitlog functie gemaakt
+Ik ben deze week vooral verder gegaan met bug fixing. Zo heb ik ervoor gezorgd dat er een 404-route is met een mooi gestileerde pagina, zodat gebruikers een nette foutmelding krijgen als ze een niet-bestaande pagina bezoeken. Daarnaast heb ik een uitlogfunctie geïmplementeerd, waarmee gebruikers veilig kunnen uitloggen en hun sessie correct wordt beëindigd.  
+![image](https://github.com/user-attachments/assets/3bb73c10-5b3d-4992-ba11-48b4348d9831)
+
+
+Verder heb ik verschillende kleine bugs opgelost die invloed hadden op de gebruikerservaring en de stabiliteit van de applicatie. Ik heb bijvoorbeeld een probleem verholpen waarbij bepaalde pagina's niet goed werden geladen en een foutmelding gaven. Ook heb ik gewerkt aan het verbeteren van de beveiliging door ervoor te zorgen dat sessies correct worden vernietigd bij het uitloggen, zodat er geen ongeautoriseerde toegang mogelijk is.  
+
+Tot slot heb ik nog wat optimalisaties doorgevoerd in de code om de prestaties van de applicatie te verbeteren. Dit omvatte onder andere het refactoren van sommige functies en het opruimen van overbodige code.
+
+## Week 6
+Deze week kwamen we erachter dat we nog niet echt een matching gedeelte hadden en alleen nog een soort standaard zoekfunctie. Omdat deze functionaliteit eigenlijk ook al bestaat in de game zelf hebben we ervoor gekozen een soort vragenlijst toegevoegd die je echt matcht aan een select aantal clans. Dit heb ik gedaan door frontend javascript alle antwoorden op te slaan en ze daarna door te sturen naar de back-end, hierna heb ik er een API aanroep van gemaakt en het resultaat getoont op de al-gemaakte resultaat pagina.
+
+Ik had hier eerst nog veel moeite mee aangezien de API niet werkte zoals ik wou. Na veel naar de link gekeken te hebben kwam ik hier uiteindelijk wel achter en heb ik de link beter geformatteerd. Dit had uiteindelijk te maken met de landcodes die Clash of Clans accepteert. Dus heb ik na overleg met Ivo sommige landen een landcode gegeven in plaats van een naam als data attribuut om die uiteindelijk door te geven aan de API.
+![image](https://github.com/user-attachments/assets/0a6cda59-d5b0-403b-8d3e-4ffa961aa21d)
+
+Hierna werkte alles goed en werden de juiste resultaten getoond.
