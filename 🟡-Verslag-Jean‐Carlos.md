@@ -58,8 +58,19 @@ zo ben ik erachter gekomen dat je met -webkit-background-clip: text; background-
 
 <img width="860" alt="Scherm­afbeelding 2025-03-28 om 14 06 35" src="https://github.com/user-attachments/assets/6821cf46-4e48-46f6-a2a9-71138fa2585f" />
 
+
+Ik ben toen verder gegaan met het vormgeven van de resultaten pagina. In het begin vond ik het een beetje lastig omdat het wel een tijdje geleden was dat ik bezig was met html en css maar eenmaal in de flow had ik het weer te pakken. Tot nu toe was het voor mij wat herhaling, maar vond ik het toch wel goed om even weer te werken met html en css code.
+
+<img width="1700" alt="Scherm­afbeelding 2025-03-28 om 14 12 10" src="https://github.com/user-attachments/assets/22133e44-b1cf-4d20-951b-67055e3feba8" />
+
 ## week 6
+In week 6 kwamen wij erachter dat we van de header beter een ejs bestand kunnen maken om het op elke pagina te kunnen tonen met 1 regel code. Dit vond ik een beetje vervelend want dat betekende dat wij onze css moesten aanpassen omdat wij code hebben weg gehaald van de pagina's. Ik ben toen aan de slag gegaan met het maken van de header.ejs zodat het later makkelijker was om de header toe te voegen.
+Met de regel code op de afbeelding konden wij vervolgens de header op elke pagina laden.
+
+<img width="345" alt="Scherm­afbeelding 2025-03-28 om 14 18 42" src="https://github.com/user-attachments/assets/dc00f7b6-44c5-4764-b404-877726db0bab" />
+
 
 ## week 7
+
 
 
