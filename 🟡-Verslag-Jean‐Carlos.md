@@ -54,8 +54,9 @@ iets wat ik voor het eerst had gedaan is werken met een gradiënt op text om de 
 
 <img width="500" alt="Scherm­afbeelding 2025-03-28 om 14 05 19" src="https://github.com/user-attachments/assets/aa1adcc2-486e-4de9-9b85-8cf46df75bf8" />
 
-<img width="860" alt="Scherm­afbeelding 2025-03-28 om 14 06 35" src="https://github.com/user-attachments/assets/6821cf46-4e48-46f6-a2a9-71138fa2585f" />
 zo ben ik erachter gekomen dat je met -webkit-background-clip: text; background-clip: text; ervoor kan zorgen dat je de gradiënt alleen op de tekst kan krijgen. Hiermee had ik nog nooit mee gewerkt dus dat von ik al een mooie toevoeging op mijn werk.
+
+<img width="860" alt="Scherm­afbeelding 2025-03-28 om 14 06 35" src="https://github.com/user-attachments/assets/6821cf46-4e48-46f6-a2a9-71138fa2585f" />
 
 ## week 6
 
