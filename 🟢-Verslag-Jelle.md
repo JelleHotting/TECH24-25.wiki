@@ -31,3 +31,6 @@ Ik had hier eerst nog veel moeite mee aangezien de API niet werkte zoals ik wou.
 ![image](https://github.com/user-attachments/assets/0a6cda59-d5b0-403b-8d3e-4ffa961aa21d)
 
 Hierna werkte alles goed en werden de juiste resultaten getoond.
+
+## Week 7
+Deze week ben ik vooral weer verder gegaan met kleine bugs fixen, zo heb ik een paar redirects verwijderd en heb ik gekeken naar functies die niet gebruikt worden en die knoppen heb ik weggehaald. Zo hebben we nog helemaal geen functie om je account te bewerken en dit hebben we dan (voor nu) ook verwijderd.
