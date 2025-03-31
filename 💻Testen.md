@@ -20,14 +20,6 @@ Apparaten: Desktop
 
 * Hoe reset je je wachtwoord als je het bent vergeten?
 
-### Profielbeheer
-
-* Hoe pas je je profielinformatie aan?
-
-* Wat gebeurt er als je een veld leeg laat in je profielinstellingen?
-
-* Hoe kun je je wijzigingen opslaan?
-
 ### Clans opslaan en verwijderen
 
 * Je wilt een clan opslaan. Hoe denk je dat je dat moet doen?
@@ -59,3 +51,6 @@ Apparaten: Desktop
 * Wat gebeurt er als iemand probeert in te loggen met een verkeerde gebruikersnaam en wachtwoord?
 
 * Hoe wordt je account beveiligd tegen ongeautoriseerde toegang?
+
+## Afsluiter 
+Bedank voor het deelnemen bij onze test. Is er nog iets wat je denk dat er echt bij moet of wat je zou willen veranderen?
