@@ -65,7 +65,7 @@ Ik wou nog wat meer met Javascript gaan werken. Hiervoor was ik opzoek gegaan na
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 21 47" src="https://github.com/user-attachments/assets/3dcded52-fcc7-467b-bee5-41881666763d" />
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 21 47" src="https://github.com/user-attachments/assets/e90f03cc-b80b-4594-9192-1bf72885fdc3" />
-<img width="245" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 22 52" src="https://github.com/user-attachments/assets/0066f903-0ac7-4648-a9c0-c6853034f80b" />
+<img width="145" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 22 52" src="https://github.com/user-attachments/assets/0066f903-0ac7-4648-a9c0-c6853034f80b" />
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 32 43" src="https://github.com/user-attachments/assets/cc6f67e6-7c85-4449-9ead-72cc1d63dcdf" />
 
 
