@@ -39,7 +39,7 @@ Ik heb een algemene stijlpagina aangemaakt voor onderander de variabele kleuren.
 ### Prototypen
 Deze week heb ik aan de backend gewekt. Specifiek aan de functie om opgeslagen clans te kunnen verwijderen. Om dit te doen moest ik daarvoor nog een paar dingen doen, namelijk 1. Het begrijpen van de backend en hoe je clans opslaat en 2. De opgeslagen clans zichtbaar maken op de profiel pagina. Na veel werk hieraan had ik aan de hand van de al geschreven code een nieuw stuk code gemaakt waardoor je de clans uit je opgeslagen lijst weg kon halen.
 
-<img width="200" height="auto" alt="Scherm­afbeelding 2025-03-28 om 12 25 37" src="https://github.com/user-attachments/assets/63398cef-818e-4c5c-9228-09ac3aa28c10" />
+<img width="400" height="auto" alt="Scherm­afbeelding 2025-03-28 om 12 25 37" src="https://github.com/user-attachments/assets/63398cef-818e-4c5c-9228-09ac3aa28c10" />
 
 ### Samen Ontwerpen
 Deze werkte alleen nog niet helemaal, wat achteraf bleek te komen omdat ik ergens "user" in plaat van "username" neer had gezet. Maar na dit samen met Jelle veranderd te hebben werkte deze functie wel. Hierna ben ik vooral bezig geweest met het mooi maken en stijlen van de profiel pagina en wat andere kleine klusjes. 
