@@ -17,6 +17,8 @@ Deze week ben ik ook begonnen met het prototypen. Ik heb onder andere de stijlin
 <img width="689" alt="Scherm­afbeelding 2025-03-07 om 14 24 25" src="https://github.com/user-attachments/assets/9c49dc65-35d6-484b-92a1-5331d8f60c53" />
 
 ## Week 5
+
+### Profotypen
 Deze week heb ik vooral aan de clan informatie pagina gewerkt. Ook zijn ik en mijn groepje deze week begonnen met het maken van sessions, hiervoor moest in in de terminal iets downloaden, maar omdat ik een "s" teveel neergezet had had ik bijna het verkeerde bestand gedownload. Voor de clan pagina heb ik een grid gebruikt, hiervoor heb ik terug moeten kijken naar hoe ik dit bij mijn FED opdracht gedaan heb omdat ik vergeten was hoe de grid werkten. Op de pagina had ik oom nog een ander probleem, namelijk de namen van de clanleden. Deze werden uit de API gehaald en allemaal in één P gezet. Dit was niet de bedoeling, omdat ik elke naam als een aparte Li in een Ol wou hebben. Om dit op te lossen heb ik op het internet gezocht en kwam ik uiteindelijk bij een forEach loop terecht. Na deze toegepast te hebben op het stukje code maakte de site van elke naam een individuele P in een Li en was het probleem opgelost.
 
 <img width="652" alt="Scherm­afbeelding 2025-03-28 om 12 22 43" src="https://github.com/user-attachments/assets/9f11b3eb-48d5-412b-9a63-b85cc1412458" />
@@ -33,7 +35,11 @@ Ik heb een algemene stijlpagina aangemaakt voor onderander de variabele kleuren.
 <img width="616" alt="Scherm­afbeelding 2025-03-28 om 12 24 06" src="https://github.com/user-attachments/assets/da6ede61-0aad-482a-8f25-757de27d747f" />
 
 ## Week 7
+
+### Prototypen
 Deze week heb ik aan de backend gewekt. Specifiek aan de functie om opgeslagen clans te kunnen verwijderen. Om dit te doen moest ik daarvoor nog een paar dingen doen, namelijk 1. Het begrijpen van de backend en hoe je clans opslaat en 2. De opgeslagen clans zichtbaar maken op de profiel pagina. Na veel werk hieraan had ik aan de hand van de al geschreven code een nieuw stuk code gemaakt waardoor je de clans uit je opgeslagen lijst weg kon halen.
+
+<img width="200" height="auto" alt="Scherm­afbeelding 2025-03-28 om 12 25 37" src="https://github.com/user-attachments/assets/63398cef-818e-4c5c-9228-09ac3aa28c10" />
 
 ### Samen Ontwerpen
 Deze werkte alleen nog niet helemaal, wat achteraf bleek te komen omdat ik ergens "user" in plaat van "username" neer had gezet. Maar na dit samen met Jelle veranderd te hebben werkte deze functie wel. Hierna ben ik vooral bezig geweest met het mooi maken en stijlen van de profiel pagina en wat andere kleine klusjes. 
@@ -41,7 +47,6 @@ Deze werkte alleen nog niet helemaal, wat achteraf bleek te komen omdat ik ergen
 ### Evalueren
 Ook heb ik deze week op Figma een mock-up gemaakt van een mogelijke licht mode voor onze site, maar na het ere met het team over te hebben, hebben we er toch voor gekozen om geen light mode toe te voegen. Verder heb ik deze week weer kleine fixes gemaakt zoals kleuren omzetten naar variabele kleuren en stukjes ejs code verplaatsen, veranderen, stijlen of verwijderen.
 
-<img width="630" alt="Scherm­afbeelding 2025-03-28 om 12 25 37" src="https://github.com/user-attachments/assets/63398cef-818e-4c5c-9228-09ac3aa28c10" />
 
 ![image](https://github.com/user-attachments/assets/349222bc-f753-462c-9b65-31b39fcb2ca0)
 
