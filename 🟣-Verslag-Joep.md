@@ -22,6 +22,8 @@ Deze week heb ik vooral aan de clan informatie pagina gewerkt. Ook zijn ik en mi
 <img width="652" alt="Scherm­afbeelding 2025-03-28 om 12 22 43" src="https://github.com/user-attachments/assets/9f11b3eb-48d5-412b-9a63-b85cc1412458" />
 
 ## Week 6
+
+### Vakkundig ontwerpen
 Ik heb een algemene stijlpagina aangemaakt voor onderander de variabele kleuren. Ook heb ik met wat uitleg van ChatGPT LazyLoad aan onze site toegevoegd. Het lazyload toevoegen ging best makkelijk, maar het echt laten werken was wat lastiger. Dit kwam omdat ik de javascript niet goed gelinkend had door er geen /javascript voor te zetten, waar het bestand in stond.
 
 <img width="383" alt="Scherm­afbeelding 2025-03-28 om 12 26 23" src="https://github.com/user-attachments/assets/036694dd-1f9d-4011-a087-844b31bb5bea" />
