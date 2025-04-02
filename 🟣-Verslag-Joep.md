@@ -59,10 +59,22 @@ Deze week heb ik
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 11 39 16" src="https://github.com/user-attachments/assets/fe285fc1-d427-42c8-a956-96de3ebec7d3" />
 
+### Prototypen en Samen Ontwerpen
+Ik wou nog wat meer met Javascript gaan werken. Hiervoor was ik opzoek gegaan naar dingen die ik nog aan de site toe kon voegen, waarna ik uitkwam bij Xss. Ik zocht eerst op DLO de bijhorende code op, maar begreep niet wat er stond, dus heb ik zowel ChatGPT als Copilot gevraagd om de code uit te leggen. Daarna heb ik meer dan een uur lang geprobeerd om deze Xss op verschillende manieren werkend te krijgen, maar zonder succes. Om dit werkend te krijgen vroeg ik zowel ChatGPT als Copilot om deze code voor mij toe te passen, eerst leek dit ergens naar toe te gaan, maar bij beide werkte het niet. Er waren verschillende errors zoals de js die niet gevonden kon worden of "sanitize" dat niet gedifined kon worden. Na dus meer dan 1.5 uur proberen vroeg ik Jelle of hij mij kon helpen hiermee. Hij heeft de Xss vervolgens werkend kunnen kijken en mij ook uitgelegd hoe hij dit gedaan had.
+
+
+<img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 21 47" src="https://github.com/user-attachments/assets/3dcded52-fcc7-467b-bee5-41881666763d" />
+<img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 21 47" src="https://github.com/user-attachments/assets/e90f03cc-b80b-4594-9192-1bf72885fdc3" />
+<img width="245" height auto alt="Scherm­afbeelding 2025-04-02 om 13 22 52" src="https://github.com/user-attachments/assets/0066f903-0ac7-4648-a9c0-c6853034f80b" />
+<img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 32 43" src="https://github.com/user-attachments/assets/cc6f67e6-7c85-4449-9ead-72cc1d63dcdf" />
+
+
+
+
 
 
 
 profiel pagina/ stijging/ daarna herontwerp
-xss toevoegen?
+
 Animaties?
 
