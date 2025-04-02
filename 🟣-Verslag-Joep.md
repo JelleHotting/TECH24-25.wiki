@@ -50,4 +50,17 @@ Ook heb ik deze week op Figma een mock-up gemaakt van een mogelijke licht mode v
 
 ![image](https://github.com/user-attachments/assets/349222bc-f753-462c-9b65-31b39fcb2ca0)
 
+## Week 8
+
+### Conceptualiseren en verbeelden 
+Deze week heb ik 
+
+<img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 11 39 16" src="https://github.com/user-attachments/assets/fe285fc1-d427-42c8-a956-96de3ebec7d3" />
+
+
+
+
+profiel pagina/ stijging/ daarna herontwerp
+xss toevoegen?
+Animaties?
 
