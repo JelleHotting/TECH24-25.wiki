@@ -48,6 +48,6 @@ Deze werkte alleen nog niet helemaal, wat achteraf bleek te komen omdat ik ergen
 Ook heb ik deze week op Figma een mock-up gemaakt van een mogelijke licht mode voor onze site, maar na het ere met het team over te hebben, hebben we er toch voor gekozen om geen light mode toe te voegen. Verder heb ik deze week weer kleine fixes gemaakt zoals kleuren omzetten naar variabele kleuren en stukjes ejs code verplaatsen, veranderen, stijlen of verwijderen.
 
 
-![image width="400" height="auto" ](https://github.com/user-attachments/assets/349222bc-f753-462c-9b65-31b39fcb2ca0)
+![image]( width="400" height="auto" https://github.com/user-attachments/assets/349222bc-f753-462c-9b65-31b39fcb2ca0)
 
 
