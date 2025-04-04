@@ -54,10 +54,15 @@ Ook heb ik deze week op Figma een mock-up gemaakt van een mogelijke licht mode v
 
 ## Week 8
 
-### Conceptualiseren en verbeelden 
-Deze week heb ik 
+### Conceptualiseren en verbeelden en prototypen 
+De stijging van de clan en profiel pagina's waren nog veel te me-fi, daarom heb ik deze week een nieuw ontwerp in Figma gemaakt voor de twee. Vervolgens ben ik op de clan pagina begonnen met de nieuwe stijling over te zetten en zodra dat klaar was heb ik hetzelfde bij de profiel pagina gedaan.
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 11 39 16" src="https://github.com/user-attachments/assets/fe285fc1-d427-42c8-a956-96de3ebec7d3" />
+
+Op het Figma ontwerp had ik een foto staan als een soort banner, dit idee had ik gekregen door te kijken naar onze 'concurrenten'. Een van deze sites had zelfs animaties staan op de foto, waardoor de foto veranderden van positie tijdens het scrollen. Dit vond ik er goed uit zien en wou ik proberen te doen met javascript animaties om mijzelf uit te dagen. Het was een beetje zoeken naar welke code ik moest gebruiken, maar uiteindelijk heb ik een animatie gemaakt waarin de foto groter wordt (binnen de section) en gebeurde word als je naar beneden scrollt. 
+
+<img width="400" height="auto" alt="Scherm­afbeelding 2025-04-04 om 11 03 14" src="https://github.com/user-attachments/assets/9c24cc8c-413a-406f-905e-5f09e9b7483d" />
+
 
 ### Prototypen en Samen Ontwerpen
 Ik wou nog wat meer met Javascript gaan werken. Hiervoor was ik opzoek gegaan naar dingen die ik nog aan de site toe kon voegen, waarna ik uitkwam bij Xss. Ik zocht eerst op DLO de bijhorende code op, maar begreep niet wat er stond, dus heb ik zowel ChatGPT als Copilot gevraagd om de code uit te leggen. Daarna heb ik meer dan een uur lang geprobeerd om deze Xss op verschillende manieren werkend te krijgen, maar zonder succes. Om dit werkend te krijgen vroeg ik zowel ChatGPT als Copilot om deze code voor mij toe te passen, eerst leek dit ergens naar toe te gaan, maar bij beide werkte het niet. Ze snapte denk ik niet wat ik bedoelde want ze stelde mij voor om een nieuw js bestand te maken en steeds daar naar te linken, wat helemaal niet de bedoeling was. Er waren verschillende errors die daardoor kwamen zoals de js die niet gevonden kon worden of "sanitize" dat niet gedifined kon worden. Na dus meer dan 1.5 uur proberen vroeg ik Jelle of hij mij kon helpen hiermee. Hij heeft de Xss vervolgens werkend kunnen kijken en mij ook uitgelegd hoe hij dit gedaan had.
@@ -72,9 +77,10 @@ Ik wou nog wat meer met Javascript gaan werken. Hiervoor was ik opzoek gegaan na
 
 
 
+
+
 Profielfotos javacript
 
 profiel pagina/ stijging/ daarna herontwerp
 
-Animaties?
 
