@@ -72,7 +72,7 @@ Ik wou nog wat meer met Javascript gaan werken. Hiervoor was ik opzoek gegaan na
 
 
 
-
+Profielfotos javacript
 
 profiel pagina/ stijging/ daarna herontwerp
 
