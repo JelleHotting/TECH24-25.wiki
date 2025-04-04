@@ -9,7 +9,7 @@ De eerste 3 weken ben ik vooral bezig geweest met opdrachten maken om zo in de b
 ## Week 4
 
 ### Conceptualiseren en verbeelden
-In deze week hebben ik en mijn groep verder gewerkt aan het conceptualiseren en verbeelden, we hebben een meerdere ideeën bedacht en voor ons uiteindelijke idee een job story en schermschetsen in Figma gemaakt. Ik heb onderandere de inlog pagina en clan informatie pagina ontworpen. Voor de clan pagina heb ik in het spel zelf gekeken naar welke informatie zij bij een clan neersteken en aan de hand vaarvan heb ik kunnen beslissen welke informatie wij op onze uiteindelijke website gaan laten zien.
+In deze week heb ik verder gewerkt aan het conceptualiseren en verbeelden, ik heb samen met mijn groep een meerdere ideeën bedacht en voor ons uiteindelijke idee een job story en schermschetsen in Figma gemaakt. Ik heb onderandere de inlog pagina en clan informatie pagina ontworpen. Voor de clan pagina heb ik in het spel zelf gekeken naar welke informatie zij bij een clan neersteken en aan de hand vaarvan heb ik kunnen beslissen welke informatie wij op onze uiteindelijke website gaan laten zien.
 
 ### Prototypen
 Deze week ben ik ook begonnen met het prototypen. Ik heb onder andere de stijling voor de inlog pagina, samen met Diego gemaakt. Deze week heb ik geleerd hoe belangrijk de beveiliging van onze website is en op wat voor manieren het fout kan gaan asl we als groep niet goed op onze security letten. Ook heb ik leren werken met data uit een API ophalen en het maken van een werkende zoekbalk. 
@@ -22,7 +22,7 @@ Week 4 is ook de week dat ik begonnen ben aan het bijhouden van mijn persoonlijk
 ## Week 5
 
 ### Profotypen
-Deze week heb ik vooral aan de clan informatie pagina gewerkt. Ook zijn ik en mijn groepje deze week begonnen met het maken van sessions, hiervoor moest in in de terminal iets downloaden, maar omdat ik een "s" teveel neergezet had had ik bijna het verkeerde bestand gedownload. Voor de clan pagina heb ik een grid gebruikt, hiervoor heb ik terug moeten kijken naar hoe ik dit bij mijn FED opdracht gedaan heb omdat ik vergeten was hoe de grid werkten. Op de pagina had ik ook nog een ander probleem, namelijk de namen van de clanleden. Deze werden uit de API gehaald en allemaal in één P gezet. Dit was niet de bedoeling, omdat ik elke naam als een aparte Li in een Ol wou hebben. Om dit op te lossen heb ik op het internet gezocht en kwam ik uiteindelijk bij een forEach loop terecht. Na deze toegepast te hebben op het stukje code maakte de site van elke naam een individuele P in een Li en was het probleem opgelost.
+Deze week heb ik vooral aan de clan informatie pagina gewerkt. Voor de clan pagina heb ik een grid gebruikt, waar ik voor moest kijken naar een van mijn oudere opdrachten om te begrijpen hoe het ookalweer werkten. Op de pagina had ik ook nog een ander probleem, namelijk de namen van de clanleden. Deze werden uit de API gehaald en allemaal in één P gezet. Dit was niet de bedoeling, omdat ik elke naam als een aparte Li in een Ol wou hebben. Om dit op te lossen heb ik op het internet gezocht en kwam ik uiteindelijk bij een forEach loop terecht. Na deze toegepast te hebben op het stukje code maakte de site van elke naam een individuele P in een Li en was het probleem opgelost.
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-03-28 om 12 22 43" src="https://github.com/user-attachments/assets/9f11b3eb-48d5-412b-9a63-b85cc1412458" />
 
@@ -40,7 +40,7 @@ Ik heb een algemene stijlpagina aangemaakt voor onderander de variabele kleuren.
 ## Week 7
 
 ### Prototypen
-Deze week heb ik aan de backend gewekt. Specifiek aan de functie om opgeslagen clans te kunnen verwijderen. Om dit te doen moest ik daarvoor nog een paar dingen doen, namelijk 1. Het begrijpen van de backend en hoe je clans opslaat en 2. De opgeslagen clans zichtbaar maken op de profiel pagina. Na veel werk hieraan had ik aan de hand van de al geschreven code een nieuw stuk code gemaakt waardoor je de clans uit je opgeslagen lijst weg kon halen.
+Deze week heb ik aan de backend gewekt. Specifiek aan de functie om opgeslagen clans te kunnen verwijderen. Ik moest hiervoor 2 dingen doen namelijk 1. Het begrijpen van de backend en hoe je clans opslaat en 2. De opgeslagen clans zichtbaar maken op de profiel pagina. Dit heb ik gedaan en de hand van de al geschreven code een nieuw stuk code gemaakt die clans uit de opgeslagen lijst verwijderd.
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-03-28 om 12 25 37" src="https://github.com/user-attachments/assets/63398cef-818e-4c5c-9228-09ac3aa28c10" />
 
@@ -50,7 +50,7 @@ Deze clan verwijder code werkte alleen nog niet helemaal, wat achteraf bleek te 
 ### Georganiseerd ontwerpen
 Deze week heb ik alle onderdelen in de wiki verdeeld per competentie, zodat er een duidelijker overzicht is van wanneer ik aan welke competentie gewerkt heb.
 
-### Evalueren
+### Evalueren en Conceptualiseren en verbeelden
 Ook heb ik deze week op Figma een mock-up gemaakt van een mogelijke licht mode voor onze site, maar na het ere met het team over te hebben, hebben we er toch voor gekozen om geen light mode toe te voegen. Verder heb ik deze week weer kleine fixes gemaakt zoals kleuren omzetten naar variabele kleuren en stukjes ejs code verplaatsen, veranderen, stijlen of verwijderen.
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 11 40 06" src="https://github.com/user-attachments/assets/84255414-d4c2-442a-a460-ede713d3f708" />
@@ -65,13 +65,13 @@ De stijging van de clan en profiel pagina's waren nog veel te me-fi, daarom heb 
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 11 39 16" src="https://github.com/user-attachments/assets/fe285fc1-d427-42c8-a956-96de3ebec7d3" />
 
-Op het Figma ontwerp had ik een foto staan als een soort banner, dit idee had ik gekregen door te kijken naar onze 'concurrenten'. Een van deze sites had zelfs animaties staan op de foto, waardoor de foto veranderden van positie tijdens het scrollen. Dit vond ik er goed uit zien en wou ik proberen te doen met javascript animaties om mijzelf uit te dagen. Het was een beetje zoeken naar welke code ik moest gebruiken, maar uiteindelijk heb ik een animatie gemaakt waarin de foto groter wordt (binnen de section) en gebeurde word als je naar beneden scrollt. 
+Op mijn Figma ontwerp had ik een foto staan als banner, wat ik als idee gekregen had door te kijken naar onze 'concurrenten' te kijken. Op een site van een concurrent had de foto een animaties die de foto van boven naar beneden liet veranderden tijdens het scrollen. Om mijzelf uit te dagen ging ik een vergelijkbare animatie met javascript maken. Uiteindelijk heb ik een animatie gemaakt waarin de foto groter (binnen de section) en geblured word als je naar beneden scrollt. 
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-04 om 11 03 14" src="https://github.com/user-attachments/assets/9c24cc8c-413a-406f-905e-5f09e9b7483d" />
 
 
 ### Prototypen en Samen Ontwerpen
-Ik wou nog wat meer met Javascript gaan werken. Hiervoor was ik opzoek gegaan naar dingen die ik nog aan de site toe kon voegen, waarna ik uitkwam bij Xss. Ik had wat problemen met het werkend krijgen van Xss waar ChatGPT en Copilot mij niet goed bij hielpen, dus vroeg ik Jelle om hulp hierbij. Hij heeft de Xss vervolgens werkend kunnen kijken en mij uitgelegd hoe hij dit gedaan had.
+Ik wou nog wat meer met Javascript gaan werken. Hiervoor was ik opzoek gegaan naar dingen die ik nog aan de site toe kon voegen, waarna ik uitkwam bij Xss. Ik had wat problemen met het werkend krijgen van Xss waar ChatGPT en Copilot mij niet goed bij hielpen, dus vroeg ik Jelle om hulp hierbij. Hij heeft de Xss vervolgens werkend kunnen kijken en mij uitgelegd hoe hij dit gedaan had. (op de foto's zijn wat fouten waarmee ik te maken had te zien)
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 21 47" src="https://github.com/user-attachments/assets/3dcded52-fcc7-467b-bee5-41881666763d" />
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 22 01" src="https://github.com/user-attachments/assets/6923d931-4e55-4672-8485-6d9918247f4d" />
