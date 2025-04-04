@@ -51,7 +51,7 @@ Deze clan verwijder code werkte alleen nog niet helemaal, wat achteraf bleek te 
 Deze week heb ik alle onderdelen in de wiki verdeeld per competentie, zodat er een duidelijker overzicht is van wanneer ik aan welke competentie gewerkt heb.
 
 ### Evalueren en Conceptualiseren en verbeelden
-Ook heb ik deze week op Figma een mock-up gemaakt van een mogelijke licht mode voor onze site, maar na het ere met het team over te hebben, hebben we er toch voor gekozen om geen light mode toe te voegen. Verder heb ik deze week weer kleine fixes gemaakt zoals kleuren omzetten naar variabele kleuren en stukjes ejs code verplaatsen, veranderen, stijlen of verwijderen.
+Ook heb ik deze week op Figma een mock-up gemaakt van een mogelijke licht mode voor onze site, maar na het er met het team over te hebben, hebben we er toch voor gekozen om geen light mode toe te voegen. Verder heb ik deze week weer kleine fixes gemaakt zoals kleuren omzetten naar variabele kleuren en stukjes ejs code verplaatsen, veranderen, stijlen of verwijderen.
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 11 40 06" src="https://github.com/user-attachments/assets/84255414-d4c2-442a-a460-ede713d3f708" />
 
