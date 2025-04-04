@@ -71,8 +71,7 @@ Op het Figma ontwerp had ik een foto staan als een soort banner, dit idee had ik
 
 
 ### Prototypen en Samen Ontwerpen
-Ik wou nog wat meer met Javascript gaan werken. Hiervoor was ik opzoek gegaan naar dingen die ik nog aan de site toe kon voegen, waarna ik uitkwam bij Xss. Ik zocht eerst op DLO de bijhorende code op, maar begreep niet wat er stond, dus heb ik zowel ChatGPT als Copilot gevraagd om de code uit te leggen. Daarna heb ik meer dan een uur lang geprobeerd om deze Xss op verschillende manieren werkend te krijgen, maar zonder succes. Om dit werkend te krijgen vroeg ik zowel ChatGPT als Copilot om deze code voor mij toe te passen, eerst leek dit ergens naar toe te gaan, maar bij beide werkte het niet. Ze snapte denk ik niet wat ik bedoelde want ze stelde mij voor om een nieuw js bestand te maken en steeds daar naar te linken, wat helemaal niet de bedoeling was. Er waren verschillende errors die daardoor kwamen zoals de js die niet gevonden kon worden of "sanitize" dat niet gedifined kon worden. Na dus meer dan 1.5 uur proberen vroeg ik Jelle of hij mij kon helpen hiermee. Hij heeft de Xss vervolgens werkend kunnen kijken en mij ook uitgelegd hoe hij dit gedaan had.
-
+Ik wou nog wat meer met Javascript gaan werken. Hiervoor was ik opzoek gegaan naar dingen die ik nog aan de site toe kon voegen, waarna ik uitkwam bij Xss. Ik had wat problemen met het werkend krijgen van Xss waar ChatGPT en Copilot mij niet goed bij hielpen, dus vroeg ik Jelle om hulp hierbij. Hij heeft de Xss vervolgens werkend kunnen kijken en mij uitgelegd hoe hij dit gedaan had.
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 21 47" src="https://github.com/user-attachments/assets/3dcded52-fcc7-467b-bee5-41881666763d" />
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 22 01" src="https://github.com/user-attachments/assets/6923d931-4e55-4672-8485-6d9918247f4d" />
