@@ -61,7 +61,7 @@ Ook heb ik deze week op Figma een mock-up gemaakt van een mogelijke licht mode v
 ## Week 8
 
 ### Professioneel ontwerpen en Conceptualiseren en verbeelden (en prototypen) 
-De stijging/ontwerp van de clan en profiel pagina's waren nog veel te leeg, daarom heb ik deze week een nieuw ontwerp in Figma gemaakt voor de twee. Vervolgens ben ik op de clan pagina begonnen met de nieuwe stijling over te zetten en zodra dat klaar was heb ik hetzelfde bij de profiel pagina gedaan.
+De stijging/ontwerp van de clan en profiel pagina's waren nog veel te simpel/leeg, daarom heb ik deze week een nieuw ontwerp in Figma gemaakt voor de twee. Vervolgens ben ik op de clan pagina begonnen met de nieuwe stijling over te zetten en zodra dat klaar was heb ik hetzelfde bij de profiel pagina gedaan.
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 11 39 16" src="https://github.com/user-attachments/assets/fe285fc1-d427-42c8-a956-96de3ebec7d3" />
 
