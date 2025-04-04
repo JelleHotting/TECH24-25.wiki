@@ -16,6 +16,9 @@ Deze week ben ik ook begonnen met het prototypen. Ik heb onder andere de stijlin
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-03-07 om 14 24 25" src="https://github.com/user-attachments/assets/9c49dc65-35d6-484b-92a1-5331d8f60c53" />
 
+### Georganiseerd ontwerpen
+Week 4 is ook de week dat ik begonnen ben aan het bijhouden van mijn persoonlijke Wiki. Hierna heb ik elke week aan het eind van de week aan de Wiki toegevoegd welk werk ik die week gedaan heb. 
+
 ## Week 5
 
 ### Profotypen
@@ -43,6 +46,9 @@ Deze week heb ik aan de backend gewekt. Specifiek aan de functie om opgeslagen c
 
 ### Samen Ontwerpen
 Deze werkte alleen nog niet helemaal, wat achteraf bleek te komen omdat ik ergens "user" in plaat van "username" neer had gezet. Maar na dit samen met Jelle veranderd te hebben werkte deze functie wel. Hierna ben ik vooral bezig geweest met het mooi maken en stijlen van de profiel pagina en wat andere kleine klusjes. 
+
+### Georganiseerd ontwerpen
+Deze week heb ik alle onderdelen in de wiki verdeeld per competentie, zodat er een duidelijker overzicht is van wanneer ik aan welke competentie gewerkt heb.
 
 ### Evalueren
 Ook heb ik deze week op Figma een mock-up gemaakt van een mogelijke licht mode voor onze site, maar na het ere met het team over te hebben, hebben we er toch voor gekozen om geen light mode toe te voegen. Verder heb ik deze week weer kleine fixes gemaakt zoals kleuren omzetten naar variabele kleuren en stukjes ejs code verplaatsen, veranderen, stijlen of verwijderen.
