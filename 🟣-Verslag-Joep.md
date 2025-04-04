@@ -17,7 +17,7 @@ Deze week ben ik ook begonnen met het prototypen. Ik heb onder andere de stijlin
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-03-07 om 14 24 25" src="https://github.com/user-attachments/assets/9c49dc65-35d6-484b-92a1-5331d8f60c53" />
 
 ### Georganiseerd ontwerpen
-Week 4 is ook de week dat ik begonnen ben aan het bijhouden van mijn persoonlijke Wiki. Hierna heb ik elke week aan het eind van de week aan de Wiki toegevoegd welk werk ik die week gedaan heb. 
+Week 4 is ook de week dat ik begonnen ben aan het bijhouden van mijn persoonlijke Wiki. Gedurende het project heb ik aan het eind van elke week aan de Wiki toegevoegd welk werk ik die week gedaan heb. 
 
 ## Week 5
 
