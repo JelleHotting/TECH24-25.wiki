@@ -78,11 +78,13 @@ Na dat de docent in week 6 mij verteld had dat ik meer met Javascript moest werk
 <img width="145" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 22 52" src="https://github.com/user-attachments/assets/0066f903-0ac7-4648-a9c0-c6853034f80b" />
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 32 43" src="https://github.com/user-attachments/assets/cc6f67e6-7c85-4449-9ead-72cc1d63dcdf" />
 
-Als extra 'challenge' heb ik een nieuwe functie aan de site toegevoegd waarmee je uit verschillende profielfoto's kan kiezen om als gebruiker te hebben. Hiervoor heb ik in javascript een "onclick" op de huidige profielfoto toegevoegd die een div met alle foto opties tevoorschijn laat komen. Vervolgens heb ik het zo gemaakt dat de foto zich daadwerkelijk aanpast aan de hand van de geklikte foto. Dit was best pittig om te doen, maar ik heb wel veel nieuwe javascript dingen geleerd waar ik hiervoor nog maar heel weinig mee gewerkt had (zoals het toevoegen van een class en het veranderen van content door het te vervangen met een foto uit een array).
+
+Als extra 'challenge' heb ik een nieuwe functie aan de site toegevoegd waarmee je uit verschillende profielfoto's kan kiezen om als gebruiker te hebben. Hiervoor heb ik in javascript een "onclick" op de huidige profielfoto toegevoegd die een div met alle foto opties tevoorschijn laat komen. Vervolgens heb ik het zo gemaakt dat de foto zich daadwerkelijk aanpast aan de hand van de geklikte foto. Dit was best pittig om te doen, maar ik heb wel veel nieuwe javascript dingen geleerd waar ik hiervoor nog maar heel weinig mee gewerkt had (zoals het toevoegen van een class en het veranderen van content door het te vervangen met een foto uit een array). Jelle heeft daarna de backend van deze functie gemaakt, zodat de gekozen foto opgeslagen word in de database.
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-04 om 11 31 16" src="https://github.com/user-attachments/assets/1f046299-086b-486c-b436-807981246ea9" />
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-04 om 11 31 59" src="https://github.com/user-attachments/assets/0d013aa0-ab60-4692-899f-df425f6e7204" />
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-04 om 11 32 28" src="https://github.com/user-attachments/assets/149a0411-0c5d-40e6-8627-0cd078f40858" />
+
 
 
  
