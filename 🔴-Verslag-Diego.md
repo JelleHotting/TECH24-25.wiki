@@ -46,4 +46,5 @@ Mijn team en ik hebben de laatste testen gedaan. mijn team en ik vroegen Matthew
 
 ### Vakkundig ontwerpen
 De afgelopen week heb ik gewerkt aan de styling van de top 10 clans, zodat deze consistent is met de rest van de applicatie. Daarnaast heb ik ervoor gezorgd dat alle content in het Nederlands is weergegeven. ook heb ik de aantal leden weg gelaten van de top 10 clans, dat hij nu de naam en de trofeeën
+![Screenshot 2025-04-05 170025](https://github.com/user-attachments/assets/85e5e332-e507-49c9-a7fb-7a9b030fb8dc)
 
