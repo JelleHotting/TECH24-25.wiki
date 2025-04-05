@@ -9,7 +9,9 @@ In de weken tot week 3 heb ik verschillende kleine oefeningen gedaan, die mij he
 In week 4 hebben mijn teamgenoot Joep en ik een start gemaakt met de inlogpagina. Daarnaast ben ik begonnen met de ontwikkeling van de clanpagina.
 Deze week heeft Ivo uitgelegd hoe belangrijk het is om de beveiliging van je website goed op te zetten. Hij liet zien hoe je met HTML-code in de naamvelden van een website de hele pagina kunt beïnvloeden. Deze week ga ik verder werken aan de code, zodat mijn team en ik op schema blijven en overzichtelijk kunnen samenwerken.
 
+
 ## Week 5
+### prototyping
 In week 5 ben ik begonnen met het werken aan de registratiepagina. Ik heb me gefocust op de lay-out van het invulformulier, waarbij ik ervoor heb gezorgd dat de invulvelden de juiste grootte hebben en op de juiste positie staan.
 ![Screenshot 2025-03-11 110053](https://github.com/user-attachments/assets/b577d321-8f49-4e0f-8397-46f314fefd4f)
 in de tweede les heb ik de login en de registreren pagina aangepast naar de doel groep. bij de registreren pagina heb ik ook een bevestig je passwoord gezet zodat din de tweede les heb ik de login en de registreren pagina aangepast naar de doel groep. bij de registreren pagina heb ik ook een bevestig je passwoord gezet zodat de gebruiker minder vouten kunt maken.
