@@ -53,7 +53,7 @@ Ik ben gaan werken aan een aantal moodboards om onze visie en de visuele stijl v
 Aan de hand van de moodboards ben ik naar de adobe color website gegaan om een color pallet te realiseren die wij kunnen gebruiken voor onze visuele stijl voor de website.
 <img width="884" alt="Scherm­afbeelding 2025-03-07 om 14 10 42" src="https://github.com/user-attachments/assets/ae966e38-724f-458f-b445-14efe40fcb0d" />
 
-Deze stappen hebben mij geholpen bij het in kaart brengen van de richtlijnen van het concept hebben bepalen welke kleuren en elementen we kunnen gebruiken voor ons design. Daaruit heb ik samen met mijn team een aantal concepten kunnen maken zoals de schermen hieronder:
+Deze stappen hebben mij geholpen bij het in kaart brengen van de richtlijnen van het concept en welke elementen we kunnen gebruiken voor ons design. Daaruit heb ik samen met mijn team een aantal concepten kunnen maken zoals de schermen hieronder:
 
 <img width="617" alt="Scherm­afbeelding 2025-03-07 om 14 16 55" src="https://github.com/user-attachments/assets/3eec7794-d240-4032-953d-6ab3c8c6b74a" />
 
@@ -62,6 +62,7 @@ Deze stappen hebben mij geholpen bij het in kaart brengen van de richtlijnen van
 <img width="434" alt="Scherm­afbeelding 2025-03-07 om 14 17 38" src="https://github.com/user-attachments/assets/6b97b15b-b800-4117-b604-a7be35e215be" />
 
 ## week 5
+### Prototypen
 in week 5 ben ik begonnen met het vormgeven van de zoek pagina van de website aan de hand van het figma ontwerp.
 <img width="1684" alt="Scherm­afbeelding 2025-03-28 om 14 03 51" src="https://github.com/user-attachments/assets/55368262-ed04-4357-b98a-fb19a7335b3a" />
 
@@ -77,6 +78,11 @@ zo ben ik erachter gekomen dat je met -webkit-background-clip: text; background-
 Ik ben toen verder gegaan met het vormgeven van de resultaten pagina. In het begin vond ik het een beetje lastig omdat het wel een tijdje geleden was dat ik bezig was met html en css maar eenmaal in de flow had ik het weer te pakken. Tot nu toe was het voor mij wat herhaling, maar vond ik het toch wel goed om even weer te werken met html en css code.
 
 <img width="1700" alt="Scherm­afbeelding 2025-03-28 om 14 12 10" src="https://github.com/user-attachments/assets/22133e44-b1cf-4d20-951b-67055e3feba8" />
+
+### Samen ontwerpen
+Jelle en ik hebben een plug-in gevonden genaamd live Share die de mogelijkheid bied om samen live te coderen. Ik ben samen met jelle aan de slag gegaan bij het maken van de registratie en login functie. Ik vond dit zelf heel goed werken omdat we elkaar live feedback kunnen geven. Ook zorgt het ervoor dat we op een lijn waren en niet door elkaar gingen werken waardoor we eventuele conflicten hebben voorkomen.
+
+Ik merkte dat we in week 5 allemaal ons plekje moesten vinden in het project. We hadden veel conflicts omdat we niet goed in branches gingen werken en de communicatie met elkaar ging wat moeizaam. Uiteindelijk hebben we met elkaar gezeten zodat iedereen een taak kan pakken om zelf te gaan doen. Dit mij heel erg omdat ik op de hoogte was van wat iedereen aan het doen was en ga ik zelf niet opeens iets doen wat een andere al doet wat voor conflicten kan zorgen.
 
 ## week 6
 In week 6 kwamen wij erachter dat we van de header beter een ejs bestand kunnen maken om het op elke pagina te kunnen tonen met 1 regel code. Dit vond ik een beetje vervelend want dat betekende dat wij onze css moesten aanpassen omdat wij code hebben weg gehaald van de pagina's. Ik ben toen aan de slag gegaan met het maken van de header.ejs zodat het later makkelijker was om de header toe te voegen.
