@@ -2,7 +2,7 @@
 # 🎓 Stageverslag CMD — Jelle
 
 **Student**: Jelle Hotting  
-**Periode**: Blok [3], Jaar [2024–2025]  
+**Periode**: Blok 3, Jaar 2024–2025  
 
 ---
 
