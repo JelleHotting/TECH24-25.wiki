@@ -88,4 +88,6 @@ Met de regel code op de afbeelding konden wij vervolgens de header op elke pagin
 ## week 7
 
 
+## week 8
+
 
