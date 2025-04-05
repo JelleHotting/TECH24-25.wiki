@@ -15,6 +15,6 @@ Voor onze logo hebben we type logo gekozen met een kleine vector van een wereld 
 
 <img width="499" alt="Scherm­afbeelding 2025-03-27 om 12 43 25" src="https://github.com/user-attachments/assets/c2f66124-6340-48b9-b584-86302fd01741" />
 
-## elementen
+## Elementen
 <img width="532" alt="Scherm­afbeelding 2025-04-05 om 15 57 56" src="https://github.com/user-attachments/assets/bd2d5462-395e-4e7d-8bbc-767997fd4a4a" />
 
