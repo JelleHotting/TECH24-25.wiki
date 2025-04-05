@@ -1,6 +1,6 @@
 # Verslag Joep
 
-## Week 3
+## Week 1-3
 
 ### Oriënteren en begrijpen
 De eerste 3 weken ben ik vooral bezig geweest met opdrachten maken om zo in de backend te leren werken. Werken in de backend bleek lastiger te zijn dan ik had verwacht. Wel heb ik veel nieuwe dingen geleerd, zoals het gebruiken van een terminal, het installeren van NPM en hiermee mijn server starten en het schijven van HTML code zonder een HTML file te gebruiken. Ook heb ik mijn kennis van frontend Javascript opnieuw naar boven gehaald, nadat ik hier een lange tijd niet mee gewerkt had.
@@ -37,7 +37,7 @@ Ik heb een algemene stijlpagina aangemaakt voor onderander de variabele kleuren.
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-03-28 om 12 24 06" src="https://github.com/user-attachments/assets/da6ede61-0aad-482a-8f25-757de27d747f" />
 
-## professioneel ontwerpen
+### Professioneel ontwerpen
 Tijdens het online feedback gesprek met de docent aan het eind van de week, vertelde de docent mij dat ik meer met Javascript moest gaan werken, om mijzelf uit te dagen tijdens dit vak. Ik de weken hierna heb ik zo veel mogelijk nieuwe dingen met Javascript proberen te doen om zowel aan de feedback van de docent te voldoen, maar ook om nieuwe dingen te leren in JS.
 
 ## Week 7
