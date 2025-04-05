@@ -2,7 +2,8 @@
 
 ## kleur
 Uit onze moodboards hebben wij een aantal kleuren weten te winnen door de kleuren via adobe color uit de moodboards uit te halen. sommige van de kleuren die erbij staan hebben wij zelf getest in onze design en gebruikt als wij het erbij vonden passen. In ons analyse is te zien welke kleuren uit de moodboard komen.
-<img width="576" alt="Scherm­afbeelding 2025-03-27 om 12 49 07" src="https://github.com/user-attachments/assets/2dfb6950-8a64-418f-be15-11a678b5a1e2" />
+
+<img width="400" height= "auto" alt="Scherm­afbeelding 2025-04-05 om 14 48 39" src="https://github.com/user-attachments/assets/1a93151c-adf3-4a72-9389-64fd5055b593" />
 
 
 ## Typografie
