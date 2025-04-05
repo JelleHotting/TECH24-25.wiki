@@ -6,7 +6,7 @@
 
 # 📑 Inhoudsopgave
 
-- [Week 1-3](#week-1-3)
+- [Week 1-3](#week-1-tot-3)
 - [Week 4](#week-4)
 - [Week 5](#week-5)
 - [Week 6](#week-6)
