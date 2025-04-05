@@ -1,4 +1,19 @@
-# Verslag Jean-Carlos
+**Student**: Jean-Carlos De Leon Vitiello  
+**Studente nummer**:
+**Periode**: Blok 3, Jaar 2024–2025  
+
+---
+
+# 📑 Inhoudsopgave
+
+- [Week 1-3](#week-1-3)
+- [Week 4](#week-4)
+- [Week 5](#week-5)
+- [Week 6](#week-6)
+- [Week 7](#week-7)
+- [Week 8](#week-8)
+
+---
 
 ## Week 1 tot 3
 In de eerste 3 weken hebben we ons in de les gefocust op het leren van een server maken en hoe je de backend kan vormgeven met javascript. Voor mij was dat een volledige nieuwe wereld die ik nog moest gaan verkennen. Zelf wist ik al van mij zelf dat ik moeite had met javascript waardoor de oefeningen in de lesmateriaal een goeie opfris beurt voor mij waren. Een aantal belangrijke leerpunten waren:
