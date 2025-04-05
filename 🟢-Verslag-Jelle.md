@@ -49,3 +49,22 @@ Gedurende het project heb ik ervoor gezorgd dat de applicatie niet alleen goed w
 ### Vakkundig ontwerpen
 Door een 404-pagina te implementeren en te zorgen voor een nette uitlogfunctie, heb ik een vakkundig ontwerp gepresenteerd dat bijdraagt aan zowel de functionaliteit als de gebruiksvriendelijkheid van de applicatie.
 
+## Week 8
+
+### Samen ontwerpen
+Deze week heb ik veel groepsgenoten geholpen met het afronden van hun werk en het zetten van de puntjes op de i. Zo heb ik Joep ondersteund bij het implementeren van een functie waarmee gebruikers hun profielfoto kunnen wijzigen. Ik begeleidde hem eerst bij het schrijven van de frontend-JavaScript en koppelde dit daarna aan de backend en database. Dit samenwerken en verdelen van de taken verliep heel soepel en effectief.
+
+### Vakkundig ontwerpen
+Het backendgedeelte van de profielfoto-functie heb ik zelfstandig gekoppeld aan de database. Daarnaast heb ik een check geschreven voor de vragenlijst, waarmee gecontroleerd wordt of het stadhuislevel van een speler overeenkomt met die van de clan. Hiermee los ik een beperking van de gebruikte API op, wat bijdraagt aan een nauwkeurige en functionele matching.
+
+### Oriënteren en begrijpen
+Bij het herschrijven van de vragenlijst ontdekte ik dat de API alleen een specifiek stadhuislevel accepteert. Daarom heb ik onderzocht hoe ik dit kon oplossen. Ik heb een eigen controlemechanisme geïmplementeerd en mijn aanpak besproken met Ivo, die bevestigde dat dit de beste oplossing is binnen de scope van het project.
+
+### Prototypen
+Door het herschrijven van de vragenlijst en het toevoegen van een controle op het stadhuislevel, heb ik een functioneel prototype verbeterd dat nu accuratere zoekresultaten levert. Ook de koppeling tussen de profielfotofunctie en de database maakt deel uit van het werkende prototype van de applicatie.
+
+![image](https://github.com/user-attachments/assets/ca36ec43-5bcd-4d96-9b10-41966edb5997)
+
+
+
+
