@@ -121,7 +121,7 @@ Ik heb de taak op me genomen op de readme te gaan maken. een aantal belangrijke 
 * licentie 
 * contact/support
 
-Ik heb hierin uitgelegd wat je moet doen om dit project zelf aan de praat te krijgen en eraan te werken. Door aan de readme te werken ben ik erachter gekomen dat je code op de volgende manier kan declareren in markdown ---code--- .
+Ik heb hierin uitgelegd wat je moet doen om dit project zelf aan de praat te krijgen en eraan te werken. Door aan de readme te werken ben ik erachter gekomen dat je code op de volgende manier kan declareren in markdown ```code``` .
 
 ### evalueren
 In week 8 ben ik samen met een test persoon ons ontwerp gaan testen. Hiermee konden wij een goed beeld krijgen of we onze visie hebben hebben behaald. We hebben een aantal tips en verbeteringen voorstellen gekregen zoals, de vragenlijst om een match te vinden kan wat meer uitblinken zodat mensen die functie meer gaan gebruiken. Ook kwamen ik erachter dat de structuur van onze website een beetje onlogisch was. Zo was de zoek en de home pagina hetzelfde maar waren er twee knoppen op de navigatie en verschillende namen die naar de zelfde pagina route. Ik heb een voorstel aan de team gedaan omdat anders te gaan doen. Dat hebben we direct doorgevoerd.
