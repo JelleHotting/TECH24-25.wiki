@@ -8,26 +8,11 @@
 # 📑 Inhoudsopgave
 
 - [Week 3](#week-3)
-  - [🔍 Oriënteren en begrijpen](#oriënteren-en-begrijpen)
 - [Week 4](#week-4)
-  - [🎨 Conceptualiseren & verbeelden](#conceptualiseren--verbeelden)
-  - [🧪 Evalueren](#evalueren)
 - [Week 5](#week-5)
-  - [🛠️ Prototypen](#prototypen)
-  - [🗂️ Georganiseerd ontwerpen](#georganiseerd-ontwerpen)
 - [Week 6](#week-6)
-  - [🎨 Conceptualiseren & verbeelden](#conceptualiseren--verbeelden-1)
-  - [🛠️ Prototypen](#prototypen-1)
-  - [🧪 Evalueren](#evalueren-1)
 - [Week 7](#week-7)
-  - [🤝 Samen ontwerpen](#samen-ontwerpen)
-  - [👨‍💼 Professioneel ontwerpen](#professioneel-ontwerpen)
-  - [⚙️ Vakkundig ontwerpen](#vakkundig-ontwerpen)
 - [Week 8](#week-8)
-  - [🤝 Samen ontwerpen](#samen-ontwerpen-1)
-  - [⚙️ Vakkundig ontwerpen](#vakkundig-ontwerpen-1)
-  - [🔍 Oriënteren en begrijpen](#oriënteren-en-begrijpen-1)
-  - [🛠️ Prototypen](#prototypen-2)
 
 ---
 
