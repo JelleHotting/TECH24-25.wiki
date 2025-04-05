@@ -65,7 +65,7 @@ Na het implementeren van de API-aanroep en het ophalen van de resultaten, heb ik
 # Week 7
 
 ### 🤝 Samen ontwerpen
-Tijdens het project heb ik nauw samengewerkt met mijn collega Ivo. Zo heb ik hem om advies gevraagd over de IP-whitelist en het gebruik van een proxy om de Clash of Clans API te omzeilen. Samen hebben we technische uitdagingen overwonnen en de werking van de applicatie verder verbeterd.
+Tijdens dit project heb ik veel aan Ivo gevraagd. Zo heb ik hem om advies gevraagd over de IP-whitelist en het gebruik van een proxy om de Clash of Clans API restricties te omzeilen. Samen hebben we technische uitdagingen overwonnen en de werking van de applicatie verder verbeterd.
 
 ### 👨‍💼 Professioneel ontwerpen
 Gedurende het project heb ik ervoor gezorgd dat de applicatie niet alleen goed werkt, maar ook veilig is. Ik heb beveiligingsmaatregelen toegevoegd, zoals het correct beëindigen van sessies bij het uitloggen en het implementeren van veilige wachtwoordbeveiliging. Dit zorgt voor een professionele en betrouwbare gebruikerservaring.
