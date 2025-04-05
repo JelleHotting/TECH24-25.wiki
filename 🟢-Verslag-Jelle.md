@@ -1,5 +1,5 @@
 <!-- COVERPAGINA -->
-# 🎓 Stageverslag CMD — Jelle
+# Verslag Jelle
 
 **Student**: Jelle Hotting  
 **Periode**: Blok 3, Jaar 2024–2025  
