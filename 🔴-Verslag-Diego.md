@@ -23,8 +23,7 @@ ik heb in week 5 gewerkt aan de styling van de login pagina en de registeren pag
 ### prototyping
 in week 6 ben ik begonnen met de site modernermaken met het plaatsen van @keyframes op de de inlog, registeren en de home pagina. op de inlog en de registeren pagina heb ik gezet dat als de pagina load, easen de login en de registeren form in het scherm. op de home pagina heb ik de @keyframe gezet op de zoek balk, wat hier gebeurt wanneer je de pagina load is dat de zoek balk uitsprijd.
 ![Screenshot 2025-04-05 162132](https://github.com/user-attachments/assets/13023f9d-d464-42bd-ba8a-60c14c94365f)
-
-
+![Screenshot 2025-04-05 170205](https://github.com/user-attachments/assets/33c50681-3e65-412b-adb9-260cd52eb702)
 
 ## Week 7
 ### Vakkundig ontwerpen
