@@ -7,7 +7,7 @@
 
 # 📑 Inhoudsopgave
 
-- [Week 3](#week-3)
+- [Week 1-3](#week-1-3)
 - [Week 4](#week-4)
 - [Week 5](#week-5)
 - [Week 6](#week-6)
@@ -16,7 +16,7 @@
 
 ---
 
-# Week 3
+# Week 1-3
 
 ### 🔍 Oriënteren en begrijpen
 In de eerste weken heb ik veel nieuwe backend-code geleerd, wat voor mij een geheel nieuw onderwerp was. Dit stelde me in staat om mijn kennis van frontend aanzienlijk uit te breiden. Ik heb geleerd hoe je een server kunt koppelen aan een project, wat mijn begrip van zowel frontend als backend heel erg heeft vergroot.
