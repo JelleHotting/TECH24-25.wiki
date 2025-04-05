@@ -85,15 +85,16 @@ Jelle en ik hebben een plug-in gevonden genaamd live Share die de mogelijkheid b
 Ik merkte dat we in week 5 allemaal ons plekje moesten vinden in het project. We hadden veel conflicts omdat we niet goed in branches gingen werken en de communicatie met elkaar ging wat moeizaam. Uiteindelijk hebben we met elkaar gezeten zodat iedereen een taak kan pakken om zelf te gaan doen. Dit mij heel erg omdat ik op de hoogte was van wat iedereen aan het doen was en ga ik zelf niet opeens iets doen wat een andere al doet wat voor conflicten kan zorgen.
 
 ## week 6
-In week 6 kwamen wij erachter dat we van de header beter een ejs bestand kunnen maken om het op elke pagina te kunnen tonen met 1 regel code. Dit vond ik een beetje vervelend want dat betekende dat wij onze css moesten aanpassen omdat wij code hebben weg gehaald van de pagina's. Ik ben toen aan de slag gegaan met het maken van de header.ejs zodat het later makkelijker was om de header toe te voegen.
+In week 6 kwamen ik erachter dankzij feedback van de team dat we van de header beter een ejs bestand kunnen maken om het op elke pagina te kunnen tonen met 1 regel code. Dit vond ik een beetje vervelend want dat betekende dat wij onze css moesten aanpassen omdat wij code hebben weg gehaald van de pagina's. Ik ben toen aan de slag gegaan met het maken van de header.ejs zodat het later makkelijker was om de header toe te voegen.
 Met de regel code op de afbeelding konden wij vervolgens de header op elke pagina laden.
 
 <img width="345" alt="Scherm­afbeelding 2025-03-28 om 14 18 42" src="https://github.com/user-attachments/assets/dc00f7b6-44c5-4764-b404-877726db0bab" />
 
 
 ## week 7
-
+### Georganiseerd ontwerpen
 
 ## week 8
-
+### Professioneel ontwerpen
+### Vakkundig ontwerpen
 
