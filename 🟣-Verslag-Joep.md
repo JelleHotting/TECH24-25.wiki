@@ -38,7 +38,7 @@ Ik heb een algemene stijlpagina aangemaakt voor onderander de variabele kleuren.
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-03-28 om 12 24 06" src="https://github.com/user-attachments/assets/da6ede61-0aad-482a-8f25-757de27d747f" />
 
 ## professioneel ontwerpen
-Feedback docent over meer js
+Tijdens het online feedback gesprek met de docent aan het eind van de week, vertelde de docent mij dat ik meer met Javascript moest gaan werken, om mijzelf uit te dagen tijdens dit vak. Ik de weken hierna heb ik zo veel mogelijk nieuwe dingen met Javascript proberen te doen om zowel aan de feedback van de docent te voldoen, maar ook om nieuwe dingen te leren in JS.
 
 ## Week 7
 
