@@ -1,9 +1,16 @@
-# Home
+# Wiki Navigatie
 
-[Home](https://github.com/JelleHotting/TECH24-25/wiki#home)
+- [🏠 Home](Home)
+- [🎨 Stijlblad](Stijlblad)
+- [💻 Testen](Testen)
+- [📄 Conceptualisering](Conceptualisering)
 
-# Conceptualisering
+## 📑 Verslagen
+- 🔴 [Verslag Diego](Verslag-Diego)
+- 🟡 [Verslag Jean-Carlos](Verslag-Jean-Carlos)
+- 🟢 [Verslag Jelle](Verslag-Jelle)
+- 🟣 [Verslag Joep](Verslag-Joep)
 
-# [Conceptualisering](https://github.com/JelleHotting/TECH24-25/wiki/%F0%9F%93%83-Conceptualisering)
-# [Stijlblad](https://github.com/JelleHotting/TECH24-25/wiki/%F0%9F%93%83-Conceptualisering)
+- [🧑‍💻 Code standaarden](Code-standaarden)
+
 
