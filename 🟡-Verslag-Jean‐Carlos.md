@@ -1,5 +1,4 @@
 **Student**: Jean-Carlos De Leon Vitiello  
-**Studente nummer**:
 **Periode**: Blok 3, Jaar 2024–2025  
 
 ---
