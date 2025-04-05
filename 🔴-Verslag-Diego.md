@@ -6,9 +6,10 @@ In de weken tot week 3 heb ik verschillende kleine oefeningen gedaan, die mij he
 
 ## week 4
 ### Conceptualiseren & verbeelden
-In week 4 hebben mijn teamgenoot Joep en ik een start gemaakt met de inlogpagina. Daarnaast ben ik begonnen met de ontwikkeling van de clanpagina.
+In week 4 hebben mijn teamgenoot Joep en ik een start gemaakt met de inlog pagina. Daarnaast ben ik begonnen met de ontwikkeling van de clanpagina.
 Deze week heeft Ivo uitgelegd hoe belangrijk het is om de beveiliging van je website goed op te zetten. Hij liet zien hoe je met HTML-code in de naamvelden van een website de hele pagina kunt beïnvloeden. Deze week ga ik verder werken aan de code, zodat mijn team en ik op schema blijven en overzichtelijk kunnen samenwerken.
-
+### Georganiseerd ontwerpen
+ik heb in week 5 gewerkt aan de styling van de login pagina en de registeren pagina door ze te zelfde styling geven en ze de zelfde functionaliteit geven.
 
 ## Week 5
 ### prototyping
@@ -17,6 +18,8 @@ In week 5 ben ik begonnen met het werken aan de registratiepagina. Ik heb me gef
 ### Evalueren
 in de tweede les heb ik de login en de registreren pagina aangepast naar de doel groep. bij de registreren pagina heb ik ook een bevestig je passwoord gezet zodat din de tweede les heb ik de login en de registreren pagina aangepast naar de doel groep. bij de registreren pagina heb ik ook een bevestig je passwoord gezet zodat de gebruiker minder vouten kunt maken.
 ![Screenshot 2025-03-13 151739](https://github.com/user-attachments/assets/e4f10840-f019-499d-9c55-2b5b4abbf74b)
+### Georganiseerd ontwerpen
+ik heb in week 5 gewerkt aan de styling van de login pagina en de registeren pagina door ze te zelfde styling geven en ze de zelfde functionaliteit geven.
 
 ## Week 6
 in week 6 ben ik begonnen met de site modernermaken met het plaatsen van @keyframes op de de inlog, registeren en de home pagina. op de inlog en de registeren pagina heb ik gezet dat als de pagina load, easen de login en de registeren form in het scherm. op de home pagina heb ik de @keyframe gezet op de zoek balk, wat hier gebeurt wanneer je de pagina load is dat de zoek balk uitsprijd.
