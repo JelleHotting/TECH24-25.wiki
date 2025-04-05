@@ -74,7 +74,7 @@ Op mijn Figma ontwerp had ik een foto staan als banner, wat ik als idee gekregen
 
 
 ### Prototypen en Samen Ontwerpen
-Na dat de docent in week 6 mij verteld had dat ik meer met Javascript moest werken (Professioneel ontwerpen week 6) deed ik er deze week zo veel mogelijk aan om dat ook te doen. Aan het begin van de week ben ik begonnen met het toevoegen van Xss. Ik had wat problemen met het werkend krijgen van hiervan waar ChatGPT en Copilot mij niet goed bij hielpen, dus vroeg ik Jelle om hulp hierbij. Hij heeft de Xss vervolgens werkend kunnen kijken en mij uitgelegd hoe hij dit gedaan had. (op de foto's zijn wat fouten waarmee ik te maken had te zien)
+Na dat de docent in week 6 mij verteld had dat ik meer met Javascript moest werken ([professioneel ontwerpen week 6](https://github.com/JelleHotting/TECH24-25/wiki/🟣-Verslag-Joep#professioneel-ontwerpen)) deed ik er deze week zo veel mogelijk aan om dat ook te doen. Aan het begin van de week ben ik begonnen met het toevoegen van Xss. Ik had wat problemen met het werkend krijgen van hiervan waar ChatGPT en Copilot mij niet goed bij hielpen, dus vroeg ik Jelle om hulp hierbij. Hij heeft de Xss vervolgens werkend kunnen kijken en mij uitgelegd hoe hij dit gedaan had. (op de foto's zijn wat fouten waarmee ik te maken had te zien)
 
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 21 47" src="https://github.com/user-attachments/assets/3dcded52-fcc7-467b-bee5-41881666763d" />
 <img width="400" height="auto" alt="Scherm­afbeelding 2025-04-02 om 13 22 01" src="https://github.com/user-attachments/assets/6923d931-4e55-4672-8485-6d9918247f4d" />
