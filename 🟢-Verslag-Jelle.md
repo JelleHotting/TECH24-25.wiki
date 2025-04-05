@@ -19,17 +19,17 @@
 # Week 3
 
 ### 🔍 Oriënteren en begrijpen
-In de eerste weken heb ik veel nieuwe backend-code geleerd, wat voor mij een geheel nieuw onderwerp was. Dit stelde me in staat om mijn kennis van frontend aanzienlijk uit te breiden. Ik heb geleerd hoe je een server kunt koppelen aan een project, wat mijn begrip van zowel frontend als backend aanzienlijk heeft vergroot.
+In de eerste weken heb ik veel nieuwe backend-code geleerd, wat voor mij een geheel nieuw onderwerp was. Dit stelde me in staat om mijn kennis van frontend aanzienlijk uit te breiden. Ik heb geleerd hoe je een server kunt koppelen aan een project, wat mijn begrip van zowel frontend als backend heel erg heeft vergroot.
 
 ---
 
 # Week 4
 
 ### 🎨 Conceptualiseren & verbeelden
-Deze week ben ik me gaan focussen op de inlogfunctie van de applicatie. Toen we ontdekten dat er per gebruiker maar één e-mail mag zijn, heb ik het belang van goede foutafhandeling bij het werken met een database begrepen. Dit concept vormde de basis voor een belangrijke verbetering in het registratieformulier en het inlogproces.
+Deze week ben ik me gaan focussen op de inlogfunctie van de applicatie. Toen we erachter kwamen dat je meerdere accounts kon aanmaken op 1 email hebben we een stukje errorhandeling hieraan toegevoegd. Dit concept vormde de basis voor een belangrijke verbetering in het registratieformulier en het inlogproces.
 
 ### 🧪 Evalueren
-Tijdens het testen van de inlogfunctie heb ik de fout ontdekt en leren begrijpen hoe belangrijk goede error handling is. Het gaf me inzicht in hoe ik de applicatie gebruiksvriendelijker kan maken door meer robuuste foutafhandelingslogica te implementeren.
+Tijdens het testen van de inlogfunctie heb ik de fout ontdekt en leren begrijpen hoe belangrijk goede error handling is. Het gaf me inzicht in hoe ik de applicatie gebruiksvriendelijker kan maken door verschillende tests uit te voeren en veel errorhandeling toe te voegen.
 
 ![image](https://github.com/user-attachments/assets/09361087-0033-45c7-b9b0-bd76603df57a)
 
@@ -41,7 +41,7 @@ Tijdens het testen van de inlogfunctie heb ik de fout ontdekt en leren begrijpen
 Deze week heb ik gewerkt aan de implementatie van een 404-route en een uitlogfunctie voor de applicatie. Ik heb een prototype van een nette foutpagina ontwikkeld, die gebruikers een begrijpelijke foutmelding biedt wanneer ze een niet-bestaande pagina bezoeken. Dit prototype was de eerste stap in het verbeteren van de gebruikerservaring.
 
 ### 🗂️ Georganiseerd ontwerpen
-Ik heb gewerkt aan het refactoren van de code en het opruimen van overbodige functies om de applicatie optimaal te maken. Dit was een belangrijk onderdeel van het organiseren van het ontwerp, wat resulteerde in een meer gestroomlijnde en efficiënte applicatie.
+Ik heb gewerkt aan het herschrijven van de code en het opruimen van overbodige functies om de applicatie optimaal te maken. Dit was een belangrijk onderdeel van het organiseren van het ontwerp, wat resulteerde in een meer gestroomlijnde en efficiënte applicatie aangezien we eerst heel veel rommelige overbodige code hadden.
 
 ![image](https://github.com/user-attachments/assets/3bb73c10-5b3d-4992-ba11-48b4348d9831)
 
@@ -90,3 +90,6 @@ Bij het herschrijven van de vragenlijst ontdekte ik dat de API alleen een specif
 Door het herschrijven van de vragenlijst en het toevoegen van een controle op het stadhuislevel, heb ik een functioneel prototype verbeterd dat nu accuratere zoekresultaten levert. Ook de koppeling tussen de profielfotofunctie en de database maakt deel uit van het werkende prototype van de applicatie.
 
 ![image](https://github.com/user-attachments/assets/ca36ec43-5bcd-4d96-9b10-41966edb5997)
+
+### 🗂️ Georganiseerd ontwerpen
+Aan het einde heb ik alle code opnieuw bekeken en heb ik de prettier plugin gebruikt om alle code mooi in te springen en eventuele onafgesloten tags juist af te sluiten. Ook heb ik een [NPM Package](https://github.com/cotrk/AIGuardian?tab=readme-ov-file#quick-start) gevonden die overbodige functies zou weghalen, deze heb ik uitgevoerd maar leek niks te doen. (Of we hadden geen sloppy code.)
