@@ -43,7 +43,7 @@ Tijdens het online feedbackgesprek met de docent, kreeg ik het advies om meer me
 ### Vakkundig ontwerpen
 Het backendgedeelte van de top 10 clans heb ik zelfstandig gekoppeld aan de database.
 
-##week 8
+## week 8
 ### Samen ontwerpen
 Mijn team en ik hebben de laatste testen gedaan. mijn team en ik vroegen Matthew om een usertest te doen op de site. hier door kregen ik inzicht op wat allemaal nog gedaan moest worden. uit de test kreeg ik te woren dat we de paginas nog een beetje moeste bijwerken.  
 
