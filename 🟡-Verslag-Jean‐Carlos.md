@@ -92,9 +92,23 @@ Met de regel code op de afbeelding konden wij vervolgens de header op elke pagin
 
 
 ## week 7
-### Georganiseerd ontwerpen
+### samenontwerpen
+Na de feedback sessie van week 6 kwamen we erachter dat de docent bij sommige in de groep wat meer javascript wilde zien omdat ze dat niet genoeg hebben gebruikt in het project. Ik merkte dat ze niet wisten wat ze moesten doen dus ben ik ze gaan helpen bij het bedenken van functies die ze eventueel nog zouden kunnen toevoegen. 
+
+* Zo kwam ik met het voorstel van het tonen van de top 10 Clans van clash of clans te tonen op de home pagina. 
+* Het mogelijk maken om de profiel foto te kunnen aanpassen.
+* als je pas inlogt eerst twee vragen te stellen om te weten wat een gebruiker wilt gaan doen.
+
+Door dit besproken te hebben hebben mijn teamleden ervoor gekozen om de eerste twee ideeën door te gaan voeren en te maken. Zelf heb ik niks aan de code gedaan maar ik ben blij dat heb kunnen helpen bij het bedenken van de ideeën. Ik was blij met de positieve reactie van de team.
+
+<img width="1554" alt="Scherm­afbeelding 2025-04-05 om 23 15 50" src="https://github.com/user-attachments/assets/3cd436fa-f5e6-42eb-b445-a07cc75b3d66" />
+
+<img width="1705" alt="Scherm­afbeelding 2025-04-05 om 23 17 02" src="https://github.com/user-attachments/assets/2a645065-74c3-4457-a69c-937c464bcdfb" />
+
+### Prototypen en uitwerken
+Zelf ben ik verder gegaan bij het maken van de wachtwoord rest functie met Nodemailer. Met Nodemailer Kon ik een transporter maken waarmee ik via een gmail account emails kon versturen. 
+<img width="920" alt="Scherm­afbeelding 2025-04-05 om 23 23 49" src="https://github.com/user-attachments/assets/453d2c07-6a6c-490b-8b8a-ad24c9ac384e" />
 
 ## week 8
-### Professioneel ontwerpen
-### Vakkundig ontwerpen
-
+### evalueren
+In week 8 ben ik samen met een test persoon ons ontwerp gaan testen. Hiermee konden wij een goed beeld krijgen of we onze visie hebben hebben behaald. We hebben een aantal tips en verbeteringen voorstellen gekregen zoals, de vragenlijst om een match te vinden kan wat meer uitblinken zodat mensen die functie meer gaan gebruiken. Ook kwamen ik erachter dat de structuur van onze website een beetje onlogisch was. Zo was de zoek en de home pagina hetzelfde maar waren er twee knoppen op de navigatie en verschillende namen die naar de zelfde pagina route. Ik heb een voorstel aan de team gedaan omdat anders te gaan doen. Dat hebben we direct doorgevoerd.
