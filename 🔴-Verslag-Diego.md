@@ -45,5 +45,5 @@ Het backendgedeelte van de top 10 clans heb ik zelfstandig gekoppeld aan de data
 Mijn team en ik hebben de laatste testen gedaan. mijn team en ik vroegen Matthew om een usertest te doen op de site. hier door kregen ik inzicht op wat allemaal nog gedaan moest worden. uit de test kreeg ik te woren dat we de paginas nog een beetje moeste bijwerken.  
 
 ### Vakkundig ontwerpen
-De afgelopen week heb ik gewerkt aan de styling van de top 10 clans, zodat deze consistent is met de rest van de applicatie. Daarnaast heb ik ervoor gezorgd dat alle content in het Nederlands is weergegeven.
+De afgelopen week heb ik gewerkt aan de styling van de top 10 clans, zodat deze consistent is met de rest van de applicatie. Daarnaast heb ik ervoor gezorgd dat alle content in het Nederlands is weergegeven. ook heb ik de aantal leden weg gelaten van de top 10 clans, dat hij nu de naam en de trofeeën
 
